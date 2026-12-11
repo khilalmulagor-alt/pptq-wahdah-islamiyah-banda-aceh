@@ -273,3 +273,20 @@ footer {
     overflow-wrap: anywhere;
     word-break: break-word;
 }
+#themeButton {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    font-size: 20px;
+    background: #333;
+    color: white;
+}
+
+body.dark {
+    background: #121212;
+    color: white;
+}
